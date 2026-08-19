@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포천여성새로일하기센터 | 당신의 내일을 응원합니다</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Noto Sans KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config for Custom Colors/Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#FFF0F0',
+                            DEFAULT: '#FF6B6B',
+                            dark: '#E55A5A',
+                        },
+                        accent: {
+                            DEFAULT: '#4ECDC4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #fff0f0 0%, #ffe3e3 100%);
+        }
+        
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+
+        /* Float animation for decorative elements */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Hide scrollbar for cleaner look in some containers */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 relative">
+
+    <header class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-brand rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-xl tracking-tight text-gray-800">포천새일센터</h1>
+                        <p class="text-xs text-gray-500">포천여성새로일하기센터</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav & CTA -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <nav class="flex space-x-6 text-sm font-medium text-gray-600">
+                        <a href="#about" class="hover:text-brand transition-colors">센터소개</a>
+                        <a href="#programs" class="hover:text-brand transition-colors">주요프로그램</a>
+                        <a href="#care" class="hover:text-brand transition-colors">사후관리</a>
+                        <a href="#location" class="hover:text-brand transition-colors">오시는길</a>
+                    </nav>
+                    <a href="tel:031-541-7943" class="bg-brand hover:bg-brand-dark text-white px-6 py-2.5 rounded-full font-semibold transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                        <i class="fa-solid fa-phone"></i> 상담 예약하기
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <a href="tel:031-541-7943" class="bg-brand text-white p-2 rounded-full w-10 h-10 flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="hero-gradient relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 flex flex-col-reverse md:flex-row items-center gap-12">
+                <!-- Text Content -->
+                <div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left z-10">
+                    <span class="inline-block py-1 px-3 rounded-full bg-white text-brand font-semibold text-sm mb-4 shadow-sm border border-brand-light">
+                        포천 지역 여성 맞춤형 취업 지원
+                    </span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+                        경력단절 고민,<br>
+                        <span class="text-brand">포천새일센터</span>와 함께<br>
+                        다시 시작할 수 있나요?
+                    </h2>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm p-5 rounded-2xl border-l-4 border-brand shadow-sm mb-8 text-gray-700">
+                        <p class="font-medium text-lg mb-2"><i class="fa-solid fa-check-circle text-brand mr-2"></i> 네, 가능합니다.</p>
+                        <p class="text-sm md:text-base leading-relaxed">
+                            상담부터 직업 교육, 취업 연결과 사후 관리까지 한 번에 돕는 종합 취업 지원 기관입니다. 당신의 당당한 내일을 위해 처음부터 끝까지 함께합니다.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                        <a href="tel:031-541-7943" class="bg-brand text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all flex justify-center items-center gap-2">
+                            <i class="fa-solid fa-phone-volume animate-pulse"></i> 031-541-7943 전화하기
+                        </a>
+                        <button onclick="alert('온라인 구직 신청 페이지로 이동합니다.\n(실제 사이트 연결 필요)')" class="bg-white text-gray-800 border-2 border-gray-200 hover:border-gray-300 px-8 py-4 rounded-xl font-bold text-lg shadow-sm hover:shadow-md transition-all flex justify-center items-center gap-2">
+                            <i class="fa-solid fa-mouse-pointer text-gray-500"></i> 구직 신청하기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="w-full md:w-1/2 relative z-10">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] md:aspect-square max-w-md mx-auto">
+                        <img src="https://placehold.co/800x800/FF6B6B/FFFFFF?text=상담사와+구직자의+따뜻한+상담+모습" alt="상담 모습" class="w-full h-full object-cover">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white text-sm text-center">
+                            포천 여성의 당당한 내일을 함께 설계하는 포천새일센터입니다.
+                        </div>
+                    </div>
+                    <!-- Decorative Elements -->
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-yellow-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-float"></div>
+                    <div class="absolute -bottom-8 -left-8 w-32 h-32 bg-accent rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float" style="animation-delay: 1.5s;"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h3 class="text-brand font-bold tracking-wider text-sm mb-2">센터 소개</h3>
+                    <h2 class="text-3xl font-bold text-gray-900">당신의 전문성을 다시 빛나게</h2>
+                    <div class="w-16 h-1 bg-brand mx-auto mt-6 rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow border border-slate-100">
+                        <div class="w-16 h-16 mx-auto bg-brand-light text-brand rounded-full flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-hands-holding-child"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-gray-800">경제 활동 참여 지원</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            포천 지역 내 경력단절 및 미취업 여성분들이 다시 자신감을 갖고 경제 활동에 참여할 수 있도록 돕습니다.
+                        </p>
+                    </div>
+                    
+                    <!-- Feature 2 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow border border-slate-100">
+                        <div class="w-16 h-16 mx-auto bg-brand-light text-brand rounded-full flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-gray-800">전문 인력 양성</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            기업이 필요로 하는 전문성을 갖춘 여성 인력으로 성장시켜 당당하게 사회로 배출합니다.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow border border-slate-100">
+                        <div class="w-16 h-16 mx-auto bg-brand-light text-brand rounded-full flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3 text-gray-800">원스톱(One-stop) 서비스</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            초기 상담부터 직업 교육, 인턴십 연계, 그리고 취업 후 사후 관리까지 모든 과정을 끊김 없이 제공합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="section-padding bg-slate-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div class="max-w-2xl">
+                        <h3 class="text-brand font-bold tracking-wider text-sm mb-2">주요 프로그램</h3>
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">나에게 맞는 취업 준비 프로그램은<br>무엇인가요?</h2>
+                        <p class="text-gray-600 text-lg border-l-4 border-gray-300 pl-4 py-1">
+                            현재 본인의 준비 상태에 맞춰 선택하세요. 각 과정은 실무 역량을 강화하고 현장 적응을 돕는 데 초점을 맞춥니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Program Cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all group">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://placehold.co/600x400/4ECDC4/ffffff?text=집단상담+프로그램" alt="집단상담" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4 bg-white text-gray-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                                준비 1단계
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-full bg-teal-50 flex items-center justify-center text-accent">
+                                    <i class="fa-solid fa-users text-lg"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-gray-900">집단상담</h4>
+                            </div>
+                            <p class="text-gray-600 mb-4">취업에 대한 막연한 두려움을 없애고 자신감을 회복하며, 이력서 및 면접 등 구직 기술을 향상시키는 프로그램입니다.</p>
+                            <ul class="text-sm text-gray-500 space-y-2">
+                                <li><i class="fa-solid fa-check text-accent mr-2"></i> 진로 탐색 및 목표 설정</li>
+                                <li><i class="fa-solid fa-check text-accent mr-2"></i> 구직 서류 작성법 코칭</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all group border-2 border-transparent hover:border-brand">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://placehold.co/600x400/FF6B6B/ffffff?text=직업교육훈련+현장" alt="직업교육훈련" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4 bg-brand text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                                핵심 역량 강화
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-full bg-brand-light flex items-center justify-center text-brand">
+                                    <i class="fa-solid fa-laptop-code text-lg"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-gray-900">직업교육훈련</h4>
+                            </div>
+                            <p class="text-gray-600 mb-4">돌봄 전문가, 디지털 마케팅 등 지역 사회와 기업이 요구하는 맞춤형 전문 직무 교육 과정을 운영합니다.</p>
+                            <ul class="text-sm text-gray-500 space-y-2">
+                                <li><i class="fa-solid fa-check text-brand mr-2"></i> 현장 맞춤형 실무 교육</li>
+                                <li><i class="fa-solid fa-check text-brand mr-2"></i> 자격증 취득 지원 (과정별 상이)</li>
+                            </ul>
+                            <div class="mt-4 text-xs text-center text-gray-400 bg-gray-50 rounded py-2">
+                                * 세부 일정 및 과정은 센터로 문의해주세요.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all group">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://placehold.co/600x400/FDB813/ffffff?text=새일여성+인턴제" alt="인턴제" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4 bg-white text-gray-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                                취업 연계
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-full bg-yellow-50 flex items-center justify-center text-yellow-500">
+                                    <i class="fa-solid fa-handshake text-lg"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-gray-900">새일여성 인턴제</h4>
+                            </div>
+                            <p class="text-gray-600 mb-4">기업 인턴십을 통해 직장 생활에 부드럽게 적응할 수 있도록 돕고, 연계 기업에는 인건비를 지원하여 채용을 촉진합니다.</p>
+                            <ul class="text-sm text-gray-500 space-y-2">
+                                <li><i class="fa-solid fa-check text-yellow-500 mr-2"></i> 직장 적응력 강화</li>
+                                <li><i class="fa-solid fa-check text-yellow-500 mr-2"></i> 정규직 전환 기회 확대</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="care" class="section-padding bg-brand text-white relative overflow-hidden">
+            <!-- Background pattern -->
+            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;"></div>
+            
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-12">
+                    <span class="inline-block bg-white/20 px-4 py-1.5 rounded-full text-sm font-semibold mb-4 backdrop-blur-sm">
+                        따뜻한 고용 유지 프로그램
+                    </span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">취업 후에도 도움을 받을 수 있나요?</h2>
+                    <p class="text-lg text-brand-light max-w-2xl mx-auto">
+                        포천새일센터는 취직에서 끝내지 않습니다.<br>
+                        워킹맘의 일과 가정 양립을 돕는 감성적인 사후 관리가 준비되어 있습니다.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Care 1 -->
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-colors">
+                        <div class="text-4xl mb-4">🧹</div>
+                        <h4 class="text-xl font-bold mb-2">무료 정리수납 서비스</h4>
+                        <p class="text-brand-light text-sm leading-relaxed mb-4">
+                            다시 일하느라 바빠진 워킹맘의 가사 부담을 덜어드립니다. 전문가가 방문하여 쾌적한 주거 환경을 만들어 드리는 수납 정리 지원 서비스입니다.
+                        </p>
+                        <div class="rounded-lg overflow-hidden border-2 border-white/10">
+                             <img src="https://placehold.co/400x200/ffffff/FF6B6B?text=정리수납+Before+%26+After" alt="정리수납" class="w-full h-auto opacity-90">
+                        </div>
+                    </div>
+
+                    <!-- Care 2 -->
+                    <div class="bg-white rounded-2xl p-8 border border-white/20 text-gray-900 shadow-xl transform md:-translate-y-4">
+                        <div class="absolute top-0 right-0 bg-yellow-400 text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-xl">인기 만점</div>
+                        <div class="text-4xl mb-4">🎁</div>
+                        <h4 class="text-xl font-bold mb-2">'취업의 맛' 이벤트</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                            당신의 첫 월급을 축하합니다! 취업자가 근무하는 기업으로 센터가 직접 응원 간식을 배달하여 직장 동료들과 기쁨을 나눌 수 있도록 지원합니다.
+                        </p>
+                        <div class="rounded-lg overflow-hidden bg-gray-100">
+                             <img src="https://placehold.co/400x200/f3f4f6/333333?text=간식+배달+이벤트+사진" alt="간식 배달" class="w-full h-auto">
+                        </div>
+                    </div>
+
+                    <!-- Care 3 -->
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-colors">
+                        <div class="text-4xl mb-4">☕</div>
+                        <h4 class="text-xl font-bold mb-2">경력단절 예방 상담</h4>
+                        <p class="text-brand-light text-sm leading-relaxed">
+                            새로운 직장 적응의 어려움, 혼자 고민하지 마세요. 취업자 초기 적응 상담은 물론, 노무 및 심리 전문가와의 1:1 상담을 지원하여 지속적인 근로를 돕습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="location" class="section-padding bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-12 items-center">
+                    <!-- Info -->
+                    <div class="w-full lg:w-1/2">
+                        <h3 class="text-brand font-bold tracking-wider text-sm mb-2">위치 및 상담</h3>
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6">센터는 어디에 있고<br>어떻게 방문하나요?</h2>
+                        
+                        <p class="text-gray-600 mb-8 text-lg">
+                            맞춤형 취업 상담을 위해 언제든 문이 열려있습니다. 방문 전 전화로 예약하시면 대기 없이 더욱 편리하게 상담 받으실 수 있습니다.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-100">
+                                <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-brand shadow-sm flex-shrink-0">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-gray-900 mb-1">오시는 길</h5>
+                                    <p class="text-gray-600 mb-2">경기도 포천시 중앙로 34번길 8,<br>포천시 근로자 종합복지관 1층</p>
+                                    <button onclick="copyAddress()" class="text-xs bg-gray-200 hover:bg-gray-300 text-gray-700 px-3 py-1 rounded transition-colors flex items-center gap-1">
+                                        <i class="fa-regular fa-copy"></i> 주소 복사하기
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-100">
+                                <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-brand shadow-sm flex-shrink-0">
+                                    <i class="fa-solid fa-clock text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-gray-900 mb-1">운영 시간</h5>
+                                    <p class="text-gray-600">평일 09:00 ~ 18:00<br><span class="text-sm text-gray-400">(점심시간 12:00~13:00 및 주말/공휴일 제외)</span></p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 p-4 rounded-xl bg-brand-light border border-brand/20">
+                                <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-brand shadow-sm flex-shrink-0">
+                                    <i class="fa-solid fa-phone text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-brand mb-1">상담 전화</h5>
+                                    <p class="text-2xl font-bold text-gray-900">031-541-7943</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map/Image -->
+                    <div class="w-full lg:w-1/2">
+                        <div class="bg-slate-200 rounded-2xl overflow-hidden shadow-lg h-[400px] relative border-4 border-white">
+                            <!-- Placeholder for actual Naver Map API -->
+                            <img src="https://placehold.co/800x600/e2e8f0/64748b?text=포천시+근로자+종합복지관+지도+또는+외관+사진" alt="지도 위치" class="w-full h-full object-cover">
+                            
+                            <!-- Fake map pin -->
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center animate-bounce">
+                                <div class="bg-brand text-white px-3 py-1 rounded-full text-sm font-bold shadow-md mb-1">포천새일센터</div>
+                                <i class="fa-solid fa-location-dot text-4xl text-brand drop-shadow-md"></i>
+                            </div>
+
+                            <div class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur text-gray-800 text-sm p-3 rounded-lg text-center shadow-sm">
+                                포천시 신읍동에 위치한 포천여성새로일하기센터 오시는 길입니다.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom CTA Action Banner -->
+    <section class="bg-gray-900 text-white py-16 text-center px-4">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4">다시 일하고 싶은 포천 여성의 꿈을 현실로 만듭니다.</h2>
+        <p class="text-gray-400 mb-8 max-w-xl mx-auto">지금 바로 전화 한 통으로 맞춤형 취업 상담을 시작하세요!</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="tel:031-541-7943" class="bg-brand hover:bg-brand-dark text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-phone"></i> 031-541-7943
+            </a>
+            <button onclick="alert('온라인 구직 신청 페이지 연결 필요')" class="bg-transparent border border-gray-600 hover:bg-gray-800 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all">
+                온라인 구직 신청하기
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-gray-100 py-10 text-center md:text-left">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <p class="font-bold text-gray-700 mb-1">포천여성새로일하기센터 (사단법인 가족보건복지협회 운영)</p>
+                <p>주소: 경기도 포천시 중앙로 34번길 8 포천시 근로자 종합복지관 1층</p>
+            </div>
+            <div>
+                <p>&copy; 2026 Pocheon Women's New Job Center. All rights reserved.</p>
+                <p class="text-xs mt-1">* 본 페이지의 교육 일정 및 세부 지원 내용은 센터 사정에 따라 변동될 수 있습니다.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Call Button (Shows only on small screens) -->
+    <div class="md:hidden fixed bottom-4 left-4 right-4 z-50">
+        <a href="tel:031-541-7943" class="w-full bg-brand text-white py-4 rounded-2xl shadow-2xl font-bold text-lg flex items-center justify-center gap-2 animate-pulse">
+            <i class="fa-solid fa-phone-volume text-xl"></i> 전화 상담 바로가기
+        </a>
+    </div>
+
+    <script>
+        // Copy address to clipboard function
+        function copyAddress() {
+            const textToCopy = "경기도 포천시 중앙로 34번길 8";
+            
+            // Try modern clipboard API first
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(textToCopy).then(() => {
+                    showCustomAlert("주소가 복사되었습니다: " + textToCopy);
+                }).catch(err => {
+                    fallbackCopyTextToClipboard(textToCopy);
+                });
+            } else {
+                fallbackCopyTextToClipboard(textToCopy);
+            }
+        }
+
+        // Fallback for older browsers or iframe context
+        function fallbackCopyTextToClipboard(text) {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            // Avoid scrolling to bottom
+            textArea.style.top = "0";
+            textArea.style.left = "0";
+            textArea.style.position = "fixed";
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+
+            try {
+                const successful = document.execCommand('copy');
+                if(successful) {
+                    showCustomAlert("주소가 복사되었습니다.");
+                } else {
+                    showCustomAlert("복사에 실패했습니다. 직접 선택하여 복사해주세요.");
+                }
+            } catch (err) {
+                console.error('Fallback: Oops, unable to copy', err);
+            }
+            document.body.removeChild(textArea);
+        }
+
+        // Custom alert to avoid browser default alert styling
+        function showCustomAlert(message) {
+            const alertBox = document.createElement('div');
+            alertBox.className = 'fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gray-900 text-white px-6 py-4 rounded-lg shadow-2xl z-[100] transition-opacity duration-300 opacity-0 flex flex-col items-center text-center max-w-[80vw]';
+            alertBox.innerHTML = `
+                <i class="fa-solid fa-check-circle text-brand text-3xl mb-2"></i>
+                <p class="font-medium">${message}</p>
+            `;
+            document.body.appendChild(alertBox);
+            
+            // Trigger animation
+            setTimeout(() => { alertBox.classList.remove('opacity-0'); }, 10);
+            
+            // Remove after 2 seconds
+            setTimeout(() => {
+                alertBox.classList.add('opacity-0');
+                setTimeout(() => { document.body.removeChild(alertBox); }, 300);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
